@@ -1,15 +1,21 @@
 {
-  "name": "transcriber",
-  "version": "1.0.0",
-  "description": "",
-  "main": "script.js",
+  "name": "simple-transcriber",
+  "version": "1.1.0",
+  "description": "A small web app that transcribes audio using OpenAI Whisper.",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "transcription",
+    "whisper",
+    "express"
+  ],
   "license": "ISC",
   "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
   "dependencies": {
     "cors": "^2.8.6",
     "express": "^5.2.1",
